@@ -1,0 +1,5 @@
+version: 1
+agent:
+  name: ip-skill-remix
+  short_description: "把通用正文配图 Skill 改造成个人 IP 正文配图 Skill"
+  default_prompt: "Use $ip-skill-remix to 帮我把一个正文配图 Skill 改造成新的个人 IP Skill，并输出可安装的 Skill 目录。"

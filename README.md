@@ -1,0 +1,79 @@
+# IP Skill Remix
+
+## 项目定位
+
+这不是一个公开个人 IP 素材包，而是一套“如何把通用正文配图 Skill 改造成个人 IP 配图 Skill”的方法模板。
+
+这套方法的原型场景是：基于“小黑正文配图 Skill”的任务结构和配图方法，拆出可复用的方法论，再迁移成新的个人 IP 正文配图 Skill。
+
+核心思路：
+
+```text
+先拆原 Skill 的正文配图方法论
+再替换角色系统
+再建立参考图资产结构
+再改造 Skill 文件
+最后用真实文章测试并反向修正
+```
+
+## 为什么不能直接公开原项目
+
+原始私有项目里包含用户个人 IP 的参考图、标准图、生成示例图和角色细节。这些资产属于个人品牌识别系统，不适合公开分享。
+
+公开版只分享：
+
+- 改造流程
+- 角色设定字段模板
+- 参考图资产结构
+- Skill 改造检查表
+- QA 和隐私边界
+
+## 适合作为网站展示的名称
+
+```text
+IP Skill Remix
+```
+
+一句话介绍：
+
+```text
+把一个通用正文配图 Skill 拆成方法论，再改造成适合自己个人 IP 的正文配图工作流。
+```
+
+## 当前公开方法包结构
+
+```text
+ip-skill-remix/
+├── README.md
+├── SKILL.md
+├── workflow.md
+├── agents/
+│   └── openai.yaml
+├── docs/
+│   ├── generated-skill-structure.md
+│   ├── privacy-boundary.md
+│   ├── qa-checklist.md
+│   ├── xiaohei-skill-deconstruction-example.md
+│   └── xiaohei-skill-deconstruction-template.md
+├── evals/
+│   └── test-prompts.md
+├── scripts/
+│   └── New-PersonalIpSkillSample.ps1
+├── templates/
+│   ├── references/
+│   ├── personal-ip-skill-template.md
+│   ├── role-profile-template.md
+│   ├── asset-structure-template.md
+│   └── skill-remix-checklist.md
+└── tests/
+```
+
+## 网站展示重点
+
+这个项目应该展示“我能把一个现成 Skill 拆开、理解它的能力边界，再迁移成自己的长期工作流”，而不是展示具体个人 IP 形象。
+
+建议页面短文案：
+
+```text
+不是照搬别人的 Skill，而是拆出方法论，再把角色系统换成自己的个人 IP。
+```
