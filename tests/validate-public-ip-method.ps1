@@ -38,6 +38,7 @@ $workflow = Read-Text "workflow.md"
 $privacy = Read-Text "docs\privacy-boundary.md"
 
 Assert-True ($readme.Contains("IP Skill Remix")) "README missing project title"
+Assert-True ($readme.Contains("https://github.com/helloianneo/ian-xiaohei-illustrations")) "README missing source Skill link"
 Assert-True ($workflow.Contains("阶段 1：拆原版 Skill")) "workflow missing stage 1"
 Assert-True ($workflow.Contains("阶段 6：安装与维护")) "workflow missing stage 6"
 Assert-True ($privacy.Contains("不公开")) "privacy boundary missing non-public section"
